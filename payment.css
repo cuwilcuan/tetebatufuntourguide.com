@@ -1,0 +1,181 @@
+/* ================================================= */
+/* PAYMENT PAGE – TETEBATU FUN TOUR GUIDE */
+/* ================================================= */
+
+:root {
+  --primary: #0f766e;
+  --accent: #facc15;
+  --dark: #1f2933;
+  --text: #4b5563;
+  --light: #f9fafb;
+  --border: #e5e7eb;
+}
+
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================= */
+/* INTRO */
+/* ============================= */
+.payment-intro {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.payment-intro p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* ============================= */
+/* PAYMENT OPTIONS */
+/* ============================= */
+.payment-options {
+  padding: 70px 0;
+  background: var(--light);
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+/* CARD */
+.payment-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.payment-card h2 {
+  font-size: 1.6rem;
+  color: var(--dark);
+  margin-bottom: 18px;
+}
+
+.payment-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.payment-card li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.payment-card a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.payment-card a:hover {
+  text-decoration: underline;
+}
+
+/* PAYPAL HIGHLIGHT */
+.payment-card.highlight {
+  border: 2px solid var(--primary);
+}
+
+.badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--primary);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* NOTE */
+/* ============================= */
+.payment-note {
+  padding: 70px 0;
+}
+
+.payment-note h2 {
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 14px;
+}
+
+.payment-note p {
+  max-width: 900px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* ============================= */
+/* CTA */
+/* ============================= */
+.payment-cta {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.payment-cta h2 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.payment-cta p {
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+.cta-btn {
+  background: var(--accent);
+  color: var(--dark);
+  padding: 16px 36px;
+  border-radius: 999px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 12px 36px rgba(250,204,21,0.6);
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 48px rgba(250,204,21,0.8);
+}
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+@media (max-width: 768px) {
+  .page-hero {
+    height: 38vh;
+  }
+
+  .page-hero h1 {
+    font-size: 2rem;
+  }
+
+  .payment-intro,
+  .payment-options,
+  .payment-note {
+    padding: 50px 20px;
+  }
+
+  .payment-cta h2 {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Form | Tetebatu Fun Tour Guide</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="description" content="Book your Lombok tour and Mount Rinjani trekking with Tetebatu Fun Tour Guide.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+ <header class="header">
+        <div class="header-container"><!-- Logo & Title -->
+            <div class="logo-section">
+                <div class="logo">
+                    <a href="index.html">
+                    <img src="logo.jpg" width="50px" height="50px" />
+                    </a>                    
+                </div>
+                <h1 class="site-title">Tetebatu Fun Tour Guide</h1>
+            </div><!-- Navigation Menu -->
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#tour-package" class="nav-link"> Tour Package <span
+                                class="dropdown-arrow">▼</span> </a>
+                        <div class="dropdown"><a href="tetebatu-tour.html" class="dropdown-item">Tetebatu Tour</a> <a
+                                href="benang-kelambu-waterfall.html" class="dropdown-item">Benang Kelambu Waterfall</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="#trekking" class="nav-link"> Trekking <span
+                                class="dropdown-arrow">▼</span> </a>
+                        <div class="dropdown"><a href="rinjani-via-tetebatu.html" class="dropdown-item">Rinjani via Tetebatu</a>
+                            <a href="rinjani-via-sembalun.html" class="dropdown-item">Rinjani via Sembalun</a> <a
+                                href="rinjani-via-torean.html" class="dropdown-item">Rinjani via Torean</a> <a
+                                href="rinjani-via-senaru.html" class="dropdown-item">Rinjani via Senaru</a> <a
+                                href="rinjani-via-timbanuh.html" class="dropdown-item">Rinjani via Timbanuh</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="about-us.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="payment.html" class="nav-link">Payment</a></li>
+                </ul>
+            </nav>
+            <!-- Book Now Button --> 
+            <a href="booking.html" class="book-now-btn">Book Now</a> 
+            <!-- Mobile Toggle -->
+            <button class="mobile-toggle" id="mobileToggle">☰</button>
+        </div>
+    </header>
+
+<!-- ============================= -->
+<!-- BOOKING FORM -->
+<!-- ============================= -->
+<section class="booking-section">
+  <div class="container">
+
+    <h2>Booking Form</h2>
+    <p class="booking-desc">
+      Please fill out the form below. Our team will contact you shortly to confirm
+      availability and details.
+    </p>
+
+    <form id="bookingForm" class="booking-form">
+
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" id="name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email" id="email" required>
+      </div>
+
+      <div class="form-group">
+        <label>WhatsApp Number *</label>
+        <input type="tel" id="whatsapp" placeholder="+62..." required>
+      </div>
+
+      <div class="form-group">
+        <label>Select Tour Package *</label>
+        <select id="package" required>
+          <option value="">-- Choose Package --</option>
+          <option>Tetebatu Walking Tour</option>
+          <option>Rinjani Trek via Tetebatu</option>
+          <option>Rinjani Summit via Sembalun</option>
+          <option>Rinjani Crater Rim Senaru</option>
+          <option>Rinjani via Torean</option>
+          <option>Secret Island Snorkeling</option>
+          <option>Benang Kelambu Waterfall Tour</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Travel Date *</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <div class="form-group">
+        <label>Number of Guests *</label>
+        <input type="number" id="guests" min="1" value="1" required>
+      </div>
+
+      <div class="form-group">
+        <label>Pickup Location *</label>
+        <input type="text" id="pickup" placeholder="Hotel / Airport / Area" required>
+      </div>
+
+      <div class="form-group full">
+        <label>Special Request (Optional)</label>
+        <textarea id="message" rows="4"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Send Booking via WhatsApp
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+        <div class="container footer-main">
+            <!-- CONTACT COLUMN -->
+            <div class="footer-block">
+                <h3>CONTACTS</h3>
+                <p>
+                    Get a question? Do not hesitate to contact us. We are happy to talk to you.
+                </p>
+
+                <ul class="footer-list">
+                    <li>📍 Tetebatu, Lombok, Indonesia 83662</li>
+                    <li>📞 +62-877-4398-1924</li>
+                    <li>✉️ tetebatufuntourguide@gmail.com</li>
+                </ul>
+
+                <div class="footer-pay-title">We Accept</div>
+                <div class="footer-payments">
+                    <img src="pay1.png" alt="Visa">
+                    <img src="pay2.png" alt="Mastercard">                
+                    <img src="pay3.png" alt="PayPal">
+                </div>
+            </div>
+
+            <!-- REVIEW / TRIPADVISOR BOX -->
+            <div class="footer-block">
+                <div class="footer-review">
+                    <div class="footer-review-logo">
+                        TripAdvisor
+                    </div>
+                    <div class="footer-review-text">
+                        Read reviews of Tetebatu Fun Tour Guide
+                    </div>
+                </div>                
+            </div>
+        </div>
+
+        <!-- BOTTOM BAR -->
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <div class="footer-copy">
+                    © COPYRIGHT 2025, TETEBATU FUN TOUR GUIDE – TETEBATU, LOMBOK, INDONESIA
+                </div>               
+            </div>
+        </div>
+
+        <!-- FLOATING WHATSAPP BUTTON -->
+        <a href="https://wa.me/6287743981924" class="wa-float" target="_blank">
+            💬 Contact us
+        </a>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

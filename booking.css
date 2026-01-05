@@ -1,0 +1,153 @@
+/* ================================================= */
+/* BOOKING FORM – TETEBATU FUN TOUR GUIDE */
+/* ================================================= */
+
+:root {
+  --primary: #0f766e;
+  --accent: #facc15;
+  --dark: #1f2933;
+  --text: #4b5563;
+  --light: #f9fafb;
+  --border: #e5e7eb;
+}
+
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+.page-hero {
+  height: 40vh;
+  background:
+    linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("booking-hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.page-hero h1 {
+  font-size: 2.4rem;
+}
+
+/* ============================= */
+/* BOOKING SECTION */
+/* ============================= */
+.booking-section {
+  padding: 80px 0;
+  background: var(--light);
+}
+
+.booking-section h2 {
+  font-size: 2.2rem;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.booking-desc {
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+/* ============================= */
+/* FORM */
+/* ============================= */
+.booking-form {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.08);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full {
+  grid-column: span 2;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--dark);
+}
+
+input,
+select,
+textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+.submit-btn {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  color: white;
+  padding: 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(15,118,110,0.4);
+}
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+@media (max-width: 768px) {
+  .page-hero {
+    height: 32vh;
+  }
+
+  .booking-form {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .form-group.full,
+  .submit-btn {
+    grid-column: span 1;
+  }
+
+  .booking-section {
+    padding: 60px 20px;
+  }
+
+  .booking-section h2 {
+    font-size: 1.7rem;
+  }
+}
